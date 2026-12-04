@@ -1,5 +1,11 @@
 .venv/
+source/
 __pycache__/
-*.pyc
+*.py[cod]
 .env
 .DS_Store
+node_modules/
+.next/
+.pytest_cache/
+dist/
+build/
